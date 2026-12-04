@@ -1,12 +1,12 @@
 {
   "rates": {
-    "sgd_usd": 0.7371832559191218,
-    "usd_sgd": 1.3565148041150197
+    "sgd_usd": 0.7279379292449533,
+    "usd_sgd": 1.3737435017807638
   },
   "computed_metrics": {
     "volatility": 0.08,
     "1y_change": 0.02
   },
-  "last_updated": "2026-12-03T12:17:49.977249",
+  "last_updated": "2026-12-04T18:46:04.709903",
   "source_file": "SGDUSD_2026-12.json"
 }
