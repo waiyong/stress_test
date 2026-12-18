@@ -1,16 +1,16 @@
 {
   "rates": {
-    "sora_rate": 0.0316435145242168,
-    "fixed_deposit_rate": 0.0396435145242168,
-    "1y_sgs": 0.0386435145242168,
-    "10y_sgs": 0.0536435145242168
+    "sora_rate": 0.033133710176339044,
+    "fixed_deposit_rate": 0.041133710176339044,
+    "1y_sgs": 0.040133710176339044,
+    "10y_sgs": 0.05513371017633904
   },
   "computed_metrics": {
-    "sora_volatility": 0.04517059141361472,
-    "fd_volatility": 0.04517059141361472,
-    "sora_1y_change": 0.012822761466846095,
-    "fd_1y_change": 0.012822761466846095
+    "sora_volatility": 0.0454288611656545,
+    "fd_volatility": 0.0454288611656545,
+    "sora_1y_change": 0.018412949002131973,
+    "fd_1y_change": 0.018412949002131973
   },
-  "last_updated": "2026-12-17T16:18:55.753283",
+  "last_updated": "2026-12-18T16:05:10.492576",
   "source_file": "singapore_rates_2026-12.json"
 }
